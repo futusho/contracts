@@ -198,7 +198,3 @@ Or if you'd like to have additional gas report, please use:
 ```sh
 make test_with_gas
 ```
-
-## If you have any questions
-
-Please, reach out to us on [Discord](https://futusho.com/discord).
